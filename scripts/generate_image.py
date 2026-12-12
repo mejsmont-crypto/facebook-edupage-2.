@@ -222,7 +222,7 @@ def main():
 
     draw.text(
         (PAD, 79),
-        "Szkoła Podstawowa w Dygowie  •  Facebook",
+        "Szkoła Podstawowa w Czerninie  •  Facebook",
         font=font(22),
         fill="#e6eefb",
     )
